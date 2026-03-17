@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Happy Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/N2cPyl83tkQ?autoplay=1&mute=1&loop=1&playlist=N2cPyl83tkQ"
+allow="autoplay"
+frameborder="0">
+</iframe>
+
+<div class="container">
+
+<h1 id="typing"></h1>
+
+<p>
+Some people come into our lives quietly and change everything in the most beautiful way 🌙🤍 <br><br>
+
+You are one of those people for me💋
+</p>
+
+<a href="message.html">
+<button>Click for Special Message 💌</button>
+</a>
+
+</div>
+
+
+<script>
+
+/* typing effect */
+
+let text = "Happy Birthday My Love 🎂";
+let index = 0;
+
+function typeEffect(){
+
+if(index < text.length){
+document.getElementById("typing").innerHTML += text.charAt(index);
+index++;
+setTimeout(typeEffect,100);
+}
+
+}
+
+typeEffect();
+
+
+/* floating white hearts */
+
+setInterval(function(){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="♥";
+heart.className="heart";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+heart.style.color="peach";
+
+document.body.appendChild(heart);
+
+setTimeout(function(){
+heart.remove();
+},6000);
+
+},500);
+
+</script>
+
+</body>
+</html>

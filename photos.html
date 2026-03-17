@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Memories</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+setInterval(function(){
+    let heart = document.createElement("div");
+    heart.innerHTML = "♥";
+    heart.className = "heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    heart.style.color = "peach";
+    document.body.appendChild(heart);
+    setTimeout(function(){ heart.remove(); }, 6000);
+}, 500);
+</script>
+<body>
+
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/N2cPyl83tkQ?autoplay=1&mute=1&loop=1&playlist=N2cPyl83tkQ"
+allow="autoplay"
+frameborder="0">
+</iframe>
+
+<div class="container">
+
+<h1>The Person Who Means So Much to Me🥰</h1>
+
+<img id="slider" src="photo5.jpeg" width="350">
+
+<br><br>
+
+<a href="index.html">
+<button>Back to Home 🎉</button>
+</a>
+
+</div>
+
+<script>
+
+let images=["photo5.jpeg","photo3.jpeg","photo2.jpeg"];
+let i=0;
+
+setInterval(function(){
+
+i++;
+if(i>=images.length){
+i=0;
+}
+
+document.getElementById("slider").src=images[i];
+
+},2000)
+
+</script>
+
+</body>
+</html>
